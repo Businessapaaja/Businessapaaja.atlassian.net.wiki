@@ -28,9 +28,27 @@ Analisis Metode dan Teknik 3,6,9 versi @HendarMoko;
  ●Vibrasi yaitu...
 Dari Angka 3 memiliki Dzat,Sifat,Karakter masing masing.
 Analisis Angka 6 Setiap unsur memiliki Dzat,Sifat,Karakter.
- ●Energi=Cahaya,Angin,Air,Tanah,Api,Ciptaan
-●Frekuensi=GelombangSuara,GelombangGerak,GelombangMagnet,GelombangDimensi,GelombangJarak,GelombangaMasa
-●Vibrasi=VibrasiRoh,VibrasiSukma,VibrasiJiwa,VibrasiIndra,VibrasiAura,VibrasiAkal.
+ ●Energi 
+1.Cahaya
+2.Angin
+3.Air
+4.Tanah
+5.Api
+6.Ciptaan
+●Frekuensi
+1.Gelombang Suara
+2.Gelombang Gerak
+3.Gelombang Magnet
+4.Gelombang Dimensi
+5 Gelombang Jarak
+6.Gelombanga Masa
+●Vibrasi
+1.Vibrasi Roh
+2.Vibrasi Sukma
+3.Vibrasi Jiwa
+4.Vibrasi Indra
+5.Vibrasi Aura
+6.Vibrasi Akal
 
  
 
